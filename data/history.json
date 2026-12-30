@@ -3761,6 +3761,28 @@
         "website",
         "updated_at"
       ]
+    },
+    {
+      "timestamp": "2026-12-30T04:42:17.555052+00:00",
+      "total_companies": 894,
+      "markets": {
+        "SET": 666,
+        "mai": 228
+      },
+      "columns": [
+        "symbol",
+        "company_name_th",
+        "company_name_en",
+        "market",
+        "industry",
+        "sector",
+        "address",
+        "zip_code",
+        "telephone",
+        "fax",
+        "website",
+        "updated_at"
+      ]
     }
   ],
   "changes": [
